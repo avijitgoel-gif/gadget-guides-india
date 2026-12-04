@@ -8,7 +8,7 @@ date: 2026-12-04
 
 > **Affiliate disclosure:** This page contains affiliate links. If you buy through them, we may earn a commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases. Prices, ratings, ranks and specifications were copied from Amazon.in product pages on 4 December 2026. Prices change often, so check the live price before you buy.
 
-Most desktop PCs sold in India, and plenty of older laptops, have no working Bluetooth. A USB Bluetooth adapter (a "dongle") fixes that for the price of a pizza, so you can pair TWS earbuds, a neckband, a Bluetooth speaker, a wireless keyboard and mouse, or a PS4 or Xbox controller. On Amazon.in these dongles start at about ₹170 and every listing promises a big number: 5.0, 5.3, 5.4, even 6.0.
+Many desktop PCs, and plenty of older laptops, have no Bluetooth radio at all. A USB Bluetooth adapter (a "dongle") fixes that for the price of a pizza, so you can pair TWS earbuds, a neckband, a Bluetooth speaker, a wireless keyboard and mouse, or a PS4 or Xbox controller. On Amazon.in these dongles start at about ₹170 and every listing promises a big number: 5.0, 5.3, 5.4, even 6.0.
 
 The problem is that the number in the title is the cheapest thing in the box to fake. One of the top five best sellers in Amazon.in's Bluetooth Adapters category is titled "CSR 5.0" while its own bullets say "CSR 4.0 Dongle" and its part number is "BT-CSR4.0". So we compared the most popular listings and then checked them against what Windows itself reports. The short version: **buy from a brand that publishes drivers and a warranty, then confirm the LMP number in Device Manager within the 10 day replacement window**.
 
