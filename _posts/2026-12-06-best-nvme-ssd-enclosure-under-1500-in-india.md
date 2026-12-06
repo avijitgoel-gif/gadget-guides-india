@@ -10,7 +10,7 @@ date: 2026-12-06
 
 Upgraded your laptop SSD and now have the old one lying in a drawer? An M.2 enclosure turns it into a pocket sized external drive for under ₹1,000. On Amazon.in almost every listing promises "10Gbps", "M & B&M Keys" and "2230/2242/2260/2280", so they all look the same.
 
-They are not. The single most common reason an enclosure "does not detect the SSD" is a protocol mismatch: the drive is an M.2 **SATA** SSD and the enclosure only speaks **NVMe**. Several listings make this worse by saying "Supports M & B&M Keys" in the title while the bullets say SATA drives will not work. So we compared the most popular enclosures under ₹1,500 and set out the 10 second notch test to run before you order. The short version: **if your SSD has two notches, buy a dual protocol (NVMe plus SATA) enclosure; if it has one notch on the right, any NVMe enclosure below will do.**
+They are not. A common reason an enclosure "does not detect the SSD" is a protocol mismatch: the drive is an M.2 **SATA** SSD and the enclosure only speaks **NVMe**. Several listings make this worse by saying "Supports M & B&M Keys" in the title while the bullets say SATA drives will not work. So we compared the most popular enclosures under ₹1,500 and set out the 10 second notch test to run before you order. The short version: **if your SSD has two notches, buy a dual protocol (NVMe plus SATA) enclosure; if it has one notch on the right, any NVMe enclosure below will do.**
 
 ## Quick answer
 
@@ -123,7 +123,7 @@ An external SSD is your backup, so protect it from power cuts and physical damag
 For NVMe drives, the PiBOX India M2-312-NE at ₹999 with 4.4 stars from 1,862 ratings on 6 December 2026, or the Sounce at ₹719 if you want to save money. If your drive may be M.2 SATA, choose a dual protocol model such as the Foxin N1 Express at ₹990 or the Cablet at ₹1,349.
 
 ### Why is my SSD not detected in the enclosure?
-The most common causes are an M.2 SATA drive in an NVMe only enclosure, a drive not pressed fully into the slot, a charge only cable, or a new drive that has not been initialised in Disk Management. Check the notches first: two notches usually means SATA.
+Common causes are an M.2 SATA drive in an NVMe only enclosure, a drive not pressed fully into the slot, a charge only cable, or a new drive that has not been initialised in Disk Management. Check the notches first: two notches usually means SATA.
 
 ### Will an NVMe enclosure work with an M.2 SATA SSD?
 Not if it uses an NVMe only bridge such as the Realtek RTL9210. You need a dual protocol enclosure (for example one with a Realtek RTL9210B) or a SATA only M.2 enclosure.
@@ -134,7 +134,7 @@ No. A 10 Gbps (USB 3.2 Gen 2) enclosure tops out around the 900+ MB/s these list
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Which is the best NVMe SSD enclosure under Rs 1500 in India?","acceptedAnswer":{"@type":"Answer","text":"For NVMe drives, the PiBOX India M2-312-NE at Rs 999 with 4.4 stars from 1,862 ratings on 6 December 2026, or the Sounce at Rs 719 if you want to save money. If your drive may be M.2 SATA, choose a dual protocol model such as the Foxin N1 Express at Rs 990 or the Cablet at Rs 1,349."}},
-{"@type":"Question","name":"Why is my SSD not detected in the enclosure?","acceptedAnswer":{"@type":"Answer","text":"The most common causes are an M.2 SATA drive in an NVMe only enclosure, a drive not pressed fully into the slot, a charge only cable, or a new drive that has not been initialised in Disk Management. Check the notches first: two notches usually means SATA."}},
+{"@type":"Question","name":"Why is my SSD not detected in the enclosure?","acceptedAnswer":{"@type":"Answer","text":"Common causes are an M.2 SATA drive in an NVMe only enclosure, a drive not pressed fully into the slot, a charge only cable, or a new drive that has not been initialised in Disk Management. Check the notches first: two notches usually means SATA."}},
 {"@type":"Question","name":"Will an NVMe enclosure work with an M.2 SATA SSD?","acceptedAnswer":{"@type":"Answer","text":"Not if it uses an NVMe only bridge such as the Realtek RTL9210. You need a dual protocol enclosure (for example one with a Realtek RTL9210B) or a SATA only M.2 enclosure."}},
 {"@type":"Question","name":"Will I get full NVMe speed over USB?","acceptedAnswer":{"@type":"Answer","text":"No. A 10 Gbps (USB 3.2 Gen 2) enclosure tops out around the 900+ MB/s these listings quote, well below a fast NVMe drive inside a laptop. It still beats a typical pen drive by a wide margin."}}
 ]}
