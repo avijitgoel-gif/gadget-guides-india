@@ -57,7 +57,7 @@ What this means in practice for a dash cam owner:
 1. **Save the clip quickly.** Loop recording overwrites the oldest files, so pull the card or lock the clip.
 2. **Keep the original memory card,** not just a WhatsApp forward or phone download.
 3. **Do not edit the clip.**
-4. **Share privately** with the police or your insurer rather than posting online.
+4. **Share privately** with the police or your insurer.
 
 This is general information, not legal advice.
 
