@@ -8,7 +8,7 @@ date: 2026-12-12
 
 > **Affiliate disclosure:** This page contains affiliate links. If you buy through them, we may earn a commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases. Prices, ratings, ranks and specifications were copied from Amazon.in product pages on 12 December 2026. Prices change often, so check the live price before you buy.
 
-A portable tyre inflator plugs into your car's 12V socket (or runs on its own battery), reads the current pressure, and stops pumping when it reaches the number you set. On Amazon.in today, the best selling digital inflators cost about ₹1,200 to ₹2,900, so a good one costs less than a single puncture visit on a highway.
+A portable tyre inflator plugs into your car's 12V socket (or runs on its own battery), reads the current pressure, and stops pumping when it reaches the number you set. On Amazon.in today, the best selling digital inflators cost about ₹1,200 to ₹2,900.
 
 Almost every listing in this range shouts "150 PSI". That number is close to irrelevant for a car: NHTSA says the correct pressure is the one your vehicle maker lists, not the one on the tyre, and Indian hatchbacks and compact SUVs commonly sit around 29 to 35 PSI cold. What matters more is whether the pump is corded or cordless, how long it may run before it needs a rest, and how honest its speed claim is. **The short version: buy the Portronics Vayu 9.0 if you want the most popular corded plus cordless inflator, the Amazon Basics DC Digital if you want the cheapest well proven corded pump, the Bergmann VoltAir if you want a 6000mAh battery, and the TUSA Drive X if you want a corded pump with the highest rating among the corded picks.**
 
@@ -53,7 +53,7 @@ Look closely at the speed claims and you will see that no two brands measure the
 - **AGARO Primo:** flat to 30 PSI within 3 minutes.
 - **Portronics Vayu 9.0:** no time claim at all.
 
-Different start points, end points and tyre sizes mean you cannot rank these pumps on speed from the listings. The more honest comparison is power: the Amazon Basics and AGARO Primo list 120W, and the Bergmann lists 100W. In daily use you are rarely filling from zero anyway. A typical job is adding a few PSI to tyres that have slowly leaked, which takes far less time on any of these.
+Different start points, end points and tyre sizes mean you cannot rank these pumps on speed from the listings. The more honest comparison is power: the Amazon Basics and AGARO Primo list 120W, and the Bergmann lists 100W. In daily use you are rarely filling from zero anyway. A typical job is adding a few PSI to tyres that have slowly leaked, which needs far less pumping than a flat tyre.
 
 ## How to set the right pressure with an inflator
 
