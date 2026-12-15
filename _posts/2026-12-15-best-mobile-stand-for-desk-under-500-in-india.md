@@ -149,7 +149,7 @@ It can if you tap hard near the top of a raised phone. An iPhone 16 Pro Max weig
 
 ## Sources
 
-- Amazon.in product pages for Ambrane Twistand 360 (B0CQLXQKGR), Ambrane Twistand (B09ZPL5VYM), Portronics Mobot III (B0CMZWBCKB), Portronics MoDesk (B07N8RQ6W7), STRIFF PS2 (B09VZBGL1N), Zebronics MTS30 (B0GQ39KR5W), Amazon Basics desktop stand (B0CP94K2BP) and Elfora 360 (B0DH8DTWJQ), plus the [Amazon.in Cell Phone Stands best seller list](https://www.amazon.in/gp/bestsellers/electronics/27295933031), checked 15 Dec 2026
+- Amazon.in product pages for Ambrane Twistand 360 (B0CQLXQKGR), Ambrane Twistand (B09ZPL5VYM), Portronics Mobot III (B0CMZWBCKB), Portronics MoDesk (B07N8RQ6W7), STRIFF PS2 (B09VZBGL1N), Zebronics MTS30 (B0GQ39KR5W), Amazon Basics desktop stand (B0CP94K2BP) and Elfora 360 (B0DH8DTWJQ), plus the [Amazon.in Cell Phone Stands best seller list](https://www.amazon.in/gp/bestsellers/electronics/27295933031?tag=rupeesmart01-21){:rel="sponsored nofollow noopener"}, checked 15 Dec 2026
 - Apple, [iPhone 16 Pro Max Tech Specs](https://support.apple.com/en-in/121032) (227 g, 6.9 inch display, 163 mm height)
 - Hansraj KK, "Assessment of stresses in the cervical spine caused by posture and position of the head", Surgical Technology International 25:277-9 (2014), [PubMed 25393825](https://pubmed.ncbi.nlm.nih.gov/25393825/); figures as reported by [The Atlantic](https://www.theatlantic.com/health/archive/2014/11/what-texting-does-to-the-spine/382890/) (18 Nov 2014)
 - The Washington Post via [The News & Observer](https://www.newsobserver.com/news/nation-world/national/article10139312.html) (21 Nov 2014), Hansraj's advice to look down with your eyes
